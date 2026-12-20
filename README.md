@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Autobrains is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Autobrains is an AI-driven autonomous driving technology company based in Europe, developing affordable agentic AI solutions for advanced driver-assistance systems (ADAS) and fully automated driving. The company offers a suite of AI-powered perception, planning, and control modules, targeting automotive manufacturers and fleet operators. Autobrains focuses on scalable, safety‑critical AI that can be integrated into existing vehicle platforms, aiming to accelerate the deployment of autonomous vehicles worldwide.
 
-**Areas:** Company
+**Areas:** Company · AI · AutonomousDriving · Automotive · AgenticAI
 
 ## Autobrains on APIs.io
 
@@ -87,22 +87,25 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.hiive.com/securities/autobrains-stock)
+- [Website](https://autobrains.ai)
+- [Security](https://clarity.com/vdp)
+- [Terms of service](https://autobrains.ai/terms-and-conditions)
+- [Privacy policy](https://autobrains.ai/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 26.8 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -118,13 +121,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
